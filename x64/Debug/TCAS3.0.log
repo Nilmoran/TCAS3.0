@@ -1,0 +1,12 @@
+﻿  ekf.c
+  logger.c
+C:\VSC Projects\Cursor\TCAS3.0\TCAS3.0\ekf.c(402,53): warning C4090: "функция": разные квалификаторы "const"
+  main.c
+C:\VSC Projects\Cursor\TCAS3.0\TCAS3.0\ekf.c(427,53): warning C4090: "функция": разные квалификаторы "const"
+C:\VSC Projects\Cursor\TCAS3.0\TCAS3.0\ekf.c(506,53): warning C4090: "функция": разные квалификаторы "const"
+C:\VSC Projects\Cursor\TCAS3.0\TCAS3.0\main.c(16,11): warning C4244: функция: преобразование "time_t" в "unsigned int", возможна потеря данных
+  sensor_models.c
+  truth_model.c
+  utils.c
+  Создание кода...
+  TCAS3.0.vcxproj -> C:\VSC Projects\Cursor\TCAS3.0\x64\Debug\TCAS3.0.exe
